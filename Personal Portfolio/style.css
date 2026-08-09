@@ -1,0 +1,84 @@
+@media screen and (max-width: 600px) {
+    .navbar ul li span{
+        display: none;
+    }
+}
+@media screen and (max-width: 600px) {
+    .navbar ul li a{
+        font-size: 12px;
+    }
+  
+}
+@media screen and (max-width: 986px) {
+    .row{
+        padding: 0px 5px;
+        flex-direction:column-reverse
+    }
+}
+.skill{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 60px;
+}
+
+.skill img{
+    width: 30px;
+    height: 30px;
+}
+@media (max-width: 986px){
+
+    .skills{
+        justify-content: center;
+    }
+
+    .skills .col-6{
+        display: flex;
+        justify-content: center;
+    }
+
+    .skill{
+        width: 100%;
+        max-width: 180px;
+    }
+}   
+
+    
+
+.left{
+    width: 65%;
+}
+
+a{
+    text-decoration: none;
+}
+.right{
+    display:inline;
+ 
+}
+#skills{
+    margin-top: 40px;
+    cursor: move;
+    
+}
+#skills h3{
+   text-align: center;
+
+
+}
+.cell img {
+    width: 35px;
+    height:35px;
+    
+
+}
+.skill:hover{
+    cursor: pointer;
+}
+
+.contact{
+    width: 1000px;
+    
+   
+}
